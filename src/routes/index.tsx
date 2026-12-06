@@ -312,6 +312,9 @@ function Strecke() {
                 <br />
                 Aber weit entfernt von monoton.
               </p>
+              <a href="/strecke" className="inline-flex min-h-12 items-center rounded-md border border-current px-5 py-2 font-semibold underline underline-offset-4">
+                Die Runde auf der Fotokarte entdecken
+              </a>
             </div>
           </div>
 
@@ -453,7 +456,7 @@ function Zielgruppe() {
 const FAQ_ITEMS = [
   {
     q: "Wann öffnet die Anmeldung und was kostet der Start?",
-    a: "Die Anmeldung ist derzeit noch nicht geöffnet. Der Anmeldestart ist voraussichtlich für den 1. Dezember 2026 vorgesehen. Den genauen Zeitpunkt bestätigen wir rechtzeitig. Die ersten 30 Startplätze gibt es zum Early-Bird-Preis von 59 €, anschließend beträgt das reguläre Startgeld 69 €.",
+    a: "Die Anmeldung ist noch geschlossen. Sobald der Anmeldestart feststeht, steht er hier. Die ersten 30 Startplätze gibt es zum Early-Bird-Preis von 59 €, anschließend beträgt das reguläre Startgeld 69 €.",
   },
   {
     q: "Wie viele Startplätze gibt es?",
@@ -473,11 +476,11 @@ const FAQ_ITEMS = [
   },
   {
     q: "Gibt es Strom, Toiletten und Duschen?",
-    a: "Eine entsprechende Infrastruktur mit Stromversorgung und sanitären Möglichkeiten ist für das Basecamp vorgesehen. Auch Duschmöglichkeiten sind Teil der aktuellen Planung. Die genauen Details und verfügbaren Anschlüsse veröffentlichen wir mit den ausführlichen Teilnehmerinformationen.",
+    a: "Strom, Wasser und sanitäre Einrichtungen sind noch in Abstimmung. Sobald feststeht, was am Basecamp zur Verfügung steht, ergänzen wir die Teilnehmerinfos.",
   },
   {
     q: "Wie sieht es mit Parken, Vans und Wohnmobilen aus?",
-    a: "Ein großer Parkplatz befindet sich unmittelbar neben dem Basecamp. Damit bleiben die Wege zwischen Fahrzeug, Crewplatz und Startbereich angenehm kurz. Auch für Vans und Wohnmobile sind Parkmöglichkeiten im direkten Veranstaltungsumfeld vorgesehen. Die genaue Flächenaufteilung und Zufahrt geben wir vor dem Event bekannt.",
+    a: "Ein großer Parkplatz befindet sich unmittelbar neben dem Basecamp. Damit bleiben die Wege zwischen Fahrzeug, Crewplatz und Startbereich angenehm kurz. Ob und wo Vans und Wohnmobile stehen dürfen, klären wir noch. Details zur Zufahrt und den Parkflächen folgen.",
   },
   {
     q: "Was brauche ich, wenn ich bis in die Nacht laufe?",
@@ -488,8 +491,12 @@ const FAQ_ITEMS = [
     a: "Dann ist dein Backyard beendet und du wirst als DNF – Did Not Finish – gewertet. Klingt erstmal hart, gehört beim Backyard aber praktisch zum Konzept: Irgendwann holt sich fast jeder sein DNF ab. Bis dahin zählen natürlich alle von dir erfolgreich absolvierten Runden.",
   },
   {
+    q: "Wird es einen Livestream geben?",
+    a: "Ein Livestream auf YouTube ist geplant. Den Link findest du vor dem Lauf hier.",
+  },
+  {
     q: "Gibt es eine Medaille?",
-    a: "Ja. Eine Medaille für die Teilnehmer des Hammer Backyard Ultra ist vorgesehen. Wie sie aussehen wird, verraten wir natürlich noch nicht.",
+    a: "Ja, eine Medaille ist im Startgeld enthalten.",
   },
 ];
 
@@ -566,11 +573,14 @@ function FinalCta() {
           </span>
         </div>
         <p className="reveal font-display mt-6 text-base font-semibold tracking-[0.08em] text-ink-foreground sm:text-lg">
-          Anmeldung voraussichtlich ab 1. Dezember 2026
+          Die Anmeldung ist noch geschlossen.
         </p>
         <p className="reveal mt-2 text-xs text-ink-foreground/60">
-          Den genauen Anmeldestart geben wir rechtzeitig bekannt.
+          Sobald der Anmeldestart feststeht, steht er hier.
         </p>
+        <a href="https://my.raceresult.com/439269/" className="reveal mt-5 inline-flex min-h-12 items-center px-3 text-sm text-gold underline underline-offset-4">
+          Veranstaltungsinfos auf RACE RESULT
+        </a>
       </div>
     </section>
   );
