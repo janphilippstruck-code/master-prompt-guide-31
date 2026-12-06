@@ -455,8 +455,8 @@ function Zielgruppe() {
 /* ---------- FAQ ---------- */
 const FAQ_ITEMS = [
   {
-    q: "Wann öffnet die Anmeldung und was kostet der Start?",
-    a: "Die Anmeldung ist noch geschlossen. Sobald der Anmeldestart feststeht, steht er hier. Die ersten 30 Startplätze gibt es zum Early-Bird-Preis von 59 €, anschließend beträgt das reguläre Startgeld 69 €.",
+    q: "Wo melde ich mich an und was kostet der Start?",
+    a: "Die Anmeldung läuft über RACE RESULT. Bezahlt wird per SEPA-Basislastschrift. Die ersten 30 Startplätze gibt es zum Early-Bird-Preis von 59 €, anschließend beträgt das reguläre Startgeld 69 €.",
   },
   {
     q: "Wie viele Startplätze gibt es?",
@@ -568,17 +568,17 @@ function FinalCta() {
           17. APRIL 2027 · SELBACHPARK HAMM
         </p>
         <div className="reveal mt-9">
-          <span className="font-display inline-flex min-h-12 cursor-default items-center rounded-md border border-gold px-8 py-3 text-sm font-semibold tracking-[0.2em] text-gold">
-            ANMELDUNG FOLGT
-          </span>
+          <a href="https://my.raceresult.com/439269/registration?lang=de" className="font-display inline-flex min-h-12 items-center rounded-md border border-gold bg-gold px-8 py-3 text-sm font-bold tracking-[0.16em] text-ink">
+            JETZT ANMELDEN
+          </a>
         </div>
-        <p className="reveal font-display mt-6 text-base font-semibold tracking-[0.08em] text-ink-foreground sm:text-lg">
-          Die Anmeldung ist noch geschlossen.
+        <p className="reveal mt-5 text-sm text-ink-foreground/80">
+          59 € für die ersten 30 Startplätze, danach 69 €. Zahlung per SEPA-Basislastschrift.
         </p>
-        <p className="reveal mt-2 text-xs text-ink-foreground/60">
-          Sobald der Anmeldestart feststeht, steht er hier.
+        <p className="reveal mt-2 text-sm text-ink-foreground/80">
+          Die Durchführung steht unter dem Vorbehalt der behördlichen Genehmigung.
         </p>
-        <a href="https://my.raceresult.com/439269/" className="reveal mt-5 inline-flex min-h-12 items-center px-3 text-sm text-gold underline underline-offset-4">
+        <a href="https://my.raceresult.com/439269/" className="reveal mt-4 inline-flex min-h-12 items-center px-3 text-sm text-gold underline underline-offset-4">
           Veranstaltungsinfos auf RACE RESULT
         </a>
       </div>

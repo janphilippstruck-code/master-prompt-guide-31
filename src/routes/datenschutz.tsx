@@ -76,9 +76,21 @@ function Datenschutz() {
 
       <h2>6. Anmeldung zur Veranstaltung</h2>
       <p>
-        Die Anmeldung zum Hammer Backyard Ultra ist derzeit noch nicht geöffnet. Über diese Website werden
-        aktuell keine Anmeldedaten erhoben. Sobald ein Anmeldeverfahren bereitsteht, informieren wir an dieser
-        Stelle über die dabei erhobenen Daten, deren Zweck, Empfänger und Speicherdauer.
+        Über diese Website selbst erheben wir keine Anmeldedaten. Die Anmeldung und die Abwicklung des
+        Startgelds per SEPA-Basislastschrift erfolgen über RACE RESULT (race result AG, Joseph-von-Fraunhofer-Str. 11,
+        76327 Pfinztal) und die beteiligten Zahlungsdienstleister.
+      </p>
+      <p>
+        Wir verarbeiten die erforderlichen Anmelde-, Kontakt- und Laufdaten für die Anmeldung, Durchführung,
+        Zeitnahme und Abrechnung (Art. 6 Abs. 1 lit. b DSGVO). Die als freiwillig gekennzeichneten Angaben
+        zu Wohnort, Erfahrung, Ziel und Basecamp dienen der organisatorischen Vorbereitung. Sie müssen für
+        die Anmeldung nicht gemacht werden. Gesetzliche Aufbewahrungspflichten, insbesondere für die
+        Abrechnung, bleiben unberührt. Im Übrigen löschen wir Daten, sobald sie für die genannten Zwecke
+        nicht mehr benötigt werden.
+      </p>
+      <p>
+        Ergänzend gelten die <a href="https://my.raceresult.com/imprint/dataprivacy">Datenschutzhinweise
+        von RACE RESULT</a>.
       </p>
 
       <h2>7. Ihre Rechte</h2>
