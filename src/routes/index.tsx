@@ -12,6 +12,10 @@ const SITE_URL = "https://hammerbackyard.xn--ballonlufer-r8a.de/";
 const OG_IMAGE = "https://hammerbackyard.xn--ballonlufer-r8a.de/social/hammer-backyard-og.jpg";
 const BALLONLAEUFER_URL = "https://xn--ballonlufer-r8a.de/";
 
+const REGISTRATION_URL = "https://my.raceresult.com/439269/registration?lang=de";
+const EVENT_DESCRIPTION =
+  "Hammer Backyard Ultra am 17. April 2027 im Selbachpark Hamm. Start um 10 Uhr, 6,706 km pro Runde, Open End. Anmeldung über RACE RESULT.";
+
 const EVENT_JSON_LD = {
   "@context": "https://schema.org",
   "@type": "Event",
@@ -20,7 +24,7 @@ const EVENT_JSON_LD = {
   eventStatus: "https://schema.org/EventScheduled",
   eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
   description:
-    "Der Hammer Backyard Ultra kommt nach Hamm. 6,706 Kilometer. Jede Stunde eine neue Runde. Start am 17. April 2027 im Selbachpark.",
+    EVENT_DESCRIPTION,
   image: [OG_IMAGE],
   location: {
     "@type": "Place",
@@ -32,6 +36,10 @@ const EVENT_JSON_LD = {
     },
   },
   url: SITE_URL,
+  offers: {
+    "@type": "Offer",
+    url: REGISTRATION_URL,
+  },
   maximumAttendeeCapacity: 150,
   organizer: {
     "@type": "Organization",
@@ -43,11 +51,11 @@ const EVENT_JSON_LD = {
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Hammer Backyard Ultra 2027 | Selbachpark Hamm" },
+      { title: "Hammer Backyard Ultra 2027 in Hamm | Anmeldung" },
       {
         name: "description",
         content:
-          "Der Hammer Backyard Ultra kommt nach Hamm. 6,706 Kilometer. Jede Stunde eine neue Runde. Start am 17. April 2027 im Selbachpark.",
+          EVENT_DESCRIPTION,
       },
       { property: "og:title", content: "Hammer Backyard Ultra" },
       {
@@ -132,12 +140,12 @@ function Header() {
               {n.label}
             </button>
           ))}
-          <button
-            onClick={() => scrollToId("anmeldung")}
-            className="font-display rounded-md border border-accent px-5 py-2.5 text-sm font-semibold tracking-[0.18em] text-accent transition-colors hover:bg-accent hover:text-accent-foreground"
+          <a
+            href={REGISTRATION_URL}
+            className="font-display uppercase rounded-md border border-accent px-5 py-2.5 text-sm font-semibold tracking-[0.18em] text-accent transition-colors hover:bg-accent hover:text-accent-foreground"
           >
-            ANMELDEINFOS
-          </button>
+            Zur Anmeldung
+          </a>
         </nav>
 
         <button
@@ -167,15 +175,13 @@ function Header() {
                 {n.label}
               </button>
             ))}
-            <button
-              onClick={() => {
-                setOpen(false);
-                scrollToId("anmeldung");
-              }}
-              className="font-display mt-2 rounded-md border border-accent px-3 py-3 text-center text-base font-semibold tracking-[0.18em] text-accent"
+            <a
+              href={REGISTRATION_URL}
+              onClick={() => setOpen(false)}
+              className="font-display uppercase mt-2 rounded-md border border-accent px-3 py-3 text-center text-base font-semibold tracking-[0.18em] text-accent"
             >
-              ANMELDEINFOS
-            </button>
+              Zur Anmeldung
+            </a>
           </div>
         </nav>
       )}
@@ -204,6 +210,9 @@ function Hero() {
           17. APRIL 2027 · SELBACHPARK HAMM
         </p>
         <h1 className="font-display mt-4 text-4xl font-bold uppercase leading-[1.14] text-ink-foreground sm:text-6xl sm:leading-[1.07] md:text-7xl">
+          <span className="mb-3 block text-xl leading-[1.15] tracking-[0.12em] text-[#e0b458] sm:text-2xl md:text-3xl" style={{ textShadow: "0 2px 10px rgba(0,0,0,0.75)" }}>
+            Hammer Backyard Ultra 2027
+          </span>
           Jede Stunde
           <br />
           schlägt die Glocke.

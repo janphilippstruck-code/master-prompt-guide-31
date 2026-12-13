@@ -88,11 +88,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Hammer Backyard Ultra 2027 | Selbachpark Hamm" },
+      { title: "Hammer Backyard Ultra 2027 in Hamm | Anmeldung" },
       {
         name: "description",
         content:
-          "Der Hammer Backyard Ultra kommt nach Hamm. 6,706 Kilometer. Jede Stunde eine neue Runde. Start am 17. April 2027 im Selbachpark.",
+          "Hammer Backyard Ultra am 17. April 2027 im Selbachpark Hamm. Start um 10 Uhr, 6,706 km pro Runde, Open End. Anmeldung über RACE RESULT.",
       },
       { property: "og:title", content: "Hammer Backyard Ultra" },
       {
